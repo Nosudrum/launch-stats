@@ -1,9 +1,9 @@
 {
-    "id": "c9605b67-8a53-4239-a8ae-577fe3b79799",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/c9605b67-8a53-4239-a8ae-577fe3b79799/",
-    "name": "Long March 2F/G | Shenzhou 24",
+    "id": "b00f0e9a-48d6-4f26-9cb5-7d19169ff7c4",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/b00f0e9a-48d6-4f26-9cb5-7d19169ff7c4/",
+    "name": "Long March 2D | Yaogan 49 Group 01",
     "response_mode": "list",
-    "slug": "long-march-2fg-shenzhou-24",
+    "slug": "long-march-2d-yaogan-49-group-01",
     "launch_designator": null,
     "status": {
         "id": 3,
@@ -11,22 +11,22 @@
         "abbrev": "Success",
         "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
     },
-    "last_updated": "2026-11-25T01:15:30Z",
-    "net": "2026-11-25T00:18:52Z",
+    "last_updated": "2026-11-26T11:20:00Z",
+    "net": "2026-11-26T09:38:00Z",
     "net_precision": {
-        "id": 0,
-        "name": "Second",
-        "abbrev": "SEC",
-        "description": "The T-0 is accurate to the second."
+        "id": 1,
+        "name": "Minute",
+        "abbrev": "MIN",
+        "description": "The T-0 is accurate to the minute."
     },
-    "window_end": "2026-11-25T00:48:00Z",
-    "window_start": "2026-11-25T00:08:00Z",
+    "window_end": "2026-11-26T09:52:00Z",
+    "window_start": "2026-11-26T09:30:00Z",
     "image": {
-        "id": 2580,
-        "name": "Shenzhou 22 launch",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/shenzhou_22_lau_image_20251129175823.jpg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/shenzhou_22_lau_image_thumbnail_20251129175823.jpeg",
-        "credit": "Xinhua",
+        "id": 1768,
+        "name": "[AUTO] Long March 2D - image",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long2520march25202d_image_20190222031211.jpeg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193719.jpeg",
+        "credit": null,
         "license": {
             "id": 1,
             "name": "Unknown",
