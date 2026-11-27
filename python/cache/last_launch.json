@@ -1,9 +1,9 @@
 {
-    "id": "2093e4fc-ac8c-4296-a1b5-deececee6a72",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/2093e4fc-ac8c-4296-a1b5-deececee6a72/",
-    "name": "Electron | Night Owls Never Sleep (StriX Launch 14)",
+    "id": "a6421db3-7c8a-4cf7-a659-cec195140f7f",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/a6421db3-7c8a-4cf7-a659-cec195140f7f/",
+    "name": "Long March 6A | Yaogan 50-04",
     "response_mode": "list",
-    "slug": "electron-night-owls-never-sleep-strix-launch-14",
+    "slug": "long-march-6a-yaogan-50-04",
     "launch_designator": null,
     "status": {
         "id": 3,
@@ -11,29 +11,29 @@
         "abbrev": "Success",
         "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
     },
-    "last_updated": "2026-11-27T04:48:55Z",
-    "net": "2026-11-27T00:15:00Z",
+    "last_updated": "2026-11-27T17:47:30Z",
+    "net": "2026-11-27T13:05:00Z",
     "net_precision": {
         "id": 1,
         "name": "Minute",
         "abbrev": "MIN",
         "description": "The T-0 is accurate to the minute."
     },
-    "window_end": "2026-11-27T01:00:00Z",
-    "window_start": "2026-11-27T00:00:00Z",
+    "window_end": "2026-11-27T13:15:00Z",
+    "window_start": "2026-11-27T12:53:00Z",
     "image": {
-        "id": 1727,
-        "name": "[AUTO] Electron - image",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-        "credit": null,
+        "id": 2450,
+        "name": "Long March 6A | SatNet LEO Group 05 launch",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_20251209050223.jpeg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_thumbnail_20251209050224.jpeg",
+        "credit": "CCTV",
         "license": {
             "id": 1,
             "name": "Unknown",
             "priority": 9,
             "link": null
         },
-        "single_use": true,
+        "single_use": false,
         "variants": []
     },
     "infographic": null
