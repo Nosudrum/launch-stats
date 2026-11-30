@@ -1,39 +1,39 @@
 {
-    "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
-    "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James \u201cJim\u201d A. Lovell)",
+    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/b0d27def-0a88-44c3-a947-1fd5b8503e2c/",
+    "name": "Falcon 9 Block 5 | USSF-380",
     "response_mode": "list",
-    "slug": "falcon-9-block-5-cygnus-crs-2-ng-25-ss-james-jim-a",
-    "launch_designator": "2026-271",
+    "slug": "falcon-9-block-5-ussf-380",
+    "launch_designator": null,
     "status": {
         "id": 3,
         "name": "Launch Successful",
         "abbrev": "Success",
         "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
     },
-    "last_updated": "2026-11-29T23:15:29Z",
-    "net": "2026-11-29T15:47:23Z",
+    "last_updated": "2026-11-30T06:50:16Z",
+    "net": "2026-11-30T04:22:05Z",
     "net_precision": {
         "id": 0,
         "name": "Second",
         "abbrev": "SEC",
         "description": "The T-0 is accurate to the second."
     },
-    "window_end": "2026-11-29T15:47:23Z",
-    "window_start": "2026-11-29T15:47:23Z",
+    "window_end": "2026-11-30T06:26:00Z",
+    "window_start": "2026-11-30T02:26:00Z",
     "image": {
-        "id": 1736,
-        "name": "Falcon 9 liftoff from LC-39A",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+        "id": 2797,
+        "name": "Falcon 9 liftoff from SLC-4E (USSF-366)",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
         "credit": "SpaceX",
         "license": {
-            "id": 5,
-            "name": "CC BY-NC 2.0",
-            "priority": 1,
-            "link": "https://creativecommons.org/licenses/by-nc/2.0/"
+            "id": 1,
+            "name": "Unknown",
+            "priority": 9,
+            "link": null
         },
-        "single_use": false,
+        "single_use": true,
         "variants": []
     },
     "infographic": null
