@@ -1,39 +1,39 @@
 {
-    "id": "13270554-4bdb-42ae-916f-1bb54492204f",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/13270554-4bdb-42ae-916f-1bb54492204f/",
-    "name": "Long March 6C | 4 satellites",
+    "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
+    "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James \u201cJim\u201d A. Lovell)",
     "response_mode": "list",
-    "slug": "long-march-6c-4-satellites",
-    "launch_designator": null,
+    "slug": "falcon-9-block-5-cygnus-crs-2-ng-25-ss-james-jim-a",
+    "launch_designator": "2026-271",
     "status": {
         "id": 3,
         "name": "Launch Successful",
         "abbrev": "Success",
         "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
     },
-    "last_updated": "2026-11-29T04:42:13Z",
-    "net": "2026-11-29T03:53:00Z",
+    "last_updated": "2026-11-29T23:15:29Z",
+    "net": "2026-11-29T15:47:23Z",
     "net_precision": {
-        "id": 1,
-        "name": "Minute",
-        "abbrev": "MIN",
-        "description": "The T-0 is accurate to the minute."
+        "id": 0,
+        "name": "Second",
+        "abbrev": "SEC",
+        "description": "The T-0 is accurate to the second."
     },
-    "window_end": "2026-11-29T04:15:00Z",
-    "window_start": "2026-11-29T03:46:00Z",
+    "window_end": "2026-11-29T15:47:23Z",
+    "window_start": "2026-11-29T15:47:23Z",
     "image": {
-        "id": 2030,
-        "name": "CZ-6C on the launch pad",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-6c_on_the_la_image_20240507065151.jpg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-6c_on_the_la_image_thumbnail_20240507065153.jpeg",
-        "credit": "SAST/CASC",
+        "id": 1736,
+        "name": "Falcon 9 liftoff from LC-39A",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+        "credit": "SpaceX",
         "license": {
-            "id": 1,
-            "name": "Unknown",
-            "priority": 9,
-            "link": null
+            "id": 5,
+            "name": "CC BY-NC 2.0",
+            "priority": 1,
+            "link": "https://creativecommons.org/licenses/by-nc/2.0/"
         },
-        "single_use": true,
+        "single_use": false,
         "variants": []
     },
     "infographic": null
