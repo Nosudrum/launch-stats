@@ -1,9 +1,9 @@
 {
-    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/b0d27def-0a88-44c3-a947-1fd5b8503e2c/",
-    "name": "Falcon 9 Block 5 | USSF-380",
+    "id": "8b46d360-6b3b-423f-9036-d5568e485624",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/",
+    "name": "Kinetica 1 | Tiangang Group 01",
     "response_mode": "list",
-    "slug": "falcon-9-block-5-ussf-380",
+    "slug": "kinetica-1-tiangang-group-01",
     "launch_designator": null,
     "status": {
         "id": 3,
@@ -11,22 +11,22 @@
         "abbrev": "Success",
         "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
     },
-    "last_updated": "2026-11-30T06:50:16Z",
-    "net": "2026-11-30T04:22:05Z",
+    "last_updated": "2026-12-01T02:35:32Z",
+    "net": "2026-12-01T01:49:00Z",
     "net_precision": {
-        "id": 0,
-        "name": "Second",
-        "abbrev": "SEC",
-        "description": "The T-0 is accurate to the second."
+        "id": 1,
+        "name": "Minute",
+        "abbrev": "MIN",
+        "description": "The T-0 is accurate to the minute."
     },
-    "window_end": "2026-11-30T06:26:00Z",
-    "window_start": "2026-11-30T02:26:00Z",
+    "window_end": "2026-12-01T02:03:00Z",
+    "window_start": "2026-12-01T01:38:00Z",
     "image": {
-        "id": 2797,
-        "name": "Falcon 9 liftoff from SLC-4E (USSF-366)",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
-        "credit": "SpaceX",
+        "id": 1755,
+        "name": "[AUTO] Kinetica 1 - image",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhongke-1a_image_20220912002218.png",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193659.png",
+        "credit": null,
         "license": {
             "id": 1,
             "name": "Unknown",
