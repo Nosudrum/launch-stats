@@ -111,7 +111,7 @@ for i in range(len(FirstStage)):
                 else:
                     recovered = False
             else:
-                if LaunchT0.iloc[i][0] <= datetime.now(timezone.utc):
+                if LaunchT0.iloc[i]["net"] <= datetime.now(timezone.utc):
                     print(
                         f"WARNING : Missing landing data for launch {LaunchName.iloc[i][0]}"
                     )
