@@ -1,39 +1,39 @@
 {
-    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
-    "name": "Falcon 9 Block 5 | NROL-53",
+    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/",
+    "name": "Falcon 9 Block 5 | USSF-321",
     "response_mode": "list",
-    "slug": "falcon-9-block-5-nrol-53",
-    "launch_designator": "2026-282",
+    "slug": "falcon-9-block-5-ussf-321",
+    "launch_designator": null,
     "status": {
         "id": 3,
         "name": "Launch Successful",
         "abbrev": "Success",
         "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
     },
-    "last_updated": "2026-12-12T00:00:45Z",
-    "net": "2026-12-11T14:00:00Z",
+    "last_updated": "2026-12-14T03:56:16Z",
+    "net": "2026-12-14T02:10:58Z",
     "net_precision": {
         "id": 0,
         "name": "Second",
         "abbrev": "SEC",
         "description": "The T-0 is accurate to the second."
     },
-    "window_end": "2026-12-11T15:20:00Z",
-    "window_start": "2026-12-11T14:00:00Z",
+    "window_end": "2026-12-14T04:11:00Z",
+    "window_start": "2026-12-14T00:11:00Z",
     "image": {
-        "id": 1736,
-        "name": "Falcon 9 liftoff from LC-39A",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+        "id": 2797,
+        "name": "Falcon 9 liftoff from SLC-4E (USSF-366)",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
         "credit": "SpaceX",
         "license": {
-            "id": 5,
-            "name": "CC BY-NC 2.0",
-            "priority": 1,
-            "link": "https://creativecommons.org/licenses/by-nc/2.0/"
+            "id": 1,
+            "name": "Unknown",
+            "priority": 9,
+            "link": null
         },
-        "single_use": false,
+        "single_use": true,
         "variants": []
     },
     "infographic": null
