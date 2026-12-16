@@ -1,9 +1,9 @@
 {
-    "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/",
-    "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
+    "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/",
+    "name": "Kinetica 1 | 2 satellites",
     "response_mode": "list",
-    "slug": "electron-insight-in-shining-armor-blacksky-gen-3-6",
+    "slug": "kinetica-1-2-satellites",
     "launch_designator": null,
     "status": {
         "id": 3,
@@ -11,21 +11,21 @@
         "abbrev": "Success",
         "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
     },
-    "last_updated": "2026-12-14T19:28:56Z",
-    "net": "2026-12-14T12:34:00Z",
+    "last_updated": "2026-12-16T03:58:17Z",
+    "net": "2026-12-16T03:21:00Z",
     "net_precision": {
         "id": 1,
         "name": "Minute",
         "abbrev": "MIN",
         "description": "The T-0 is accurate to the minute."
     },
-    "window_end": "2026-12-14T14:35:00Z",
-    "window_start": "2026-12-14T11:45:00Z",
+    "window_end": "2026-12-16T04:26:00Z",
+    "window_start": "2026-12-16T03:11:00Z",
     "image": {
-        "id": 1727,
-        "name": "[AUTO] Electron - image",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+        "id": 1755,
+        "name": "[AUTO] Kinetica 1 - image",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhongke-1a_image_20220912002218.png",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193659.png",
         "credit": null,
         "license": {
             "id": 1,
