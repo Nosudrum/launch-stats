@@ -1,37 +1,37 @@
 {
-    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
-    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
+    "name": "Long March 8A | SatNet LEO Group 32",
     "response_mode": "list",
-    "slug": "falcon-9-block-5-amazon-leo-lf-04",
-    "launch_designator": "2026-289",
+    "slug": "long-march-8a-satnet-leo-group-32",
+    "launch_designator": null,
     "status": {
         "id": 3,
         "name": "Launch Successful",
         "abbrev": "Success",
         "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
     },
-    "last_updated": "2026-12-19T17:06:24Z",
-    "net": "2026-12-19T11:18:00Z",
+    "last_updated": "2026-12-21T02:29:28Z",
+    "net": "2026-12-21T00:46:00Z",
     "net_precision": {
         "id": 1,
         "name": "Minute",
         "abbrev": "MIN",
         "description": "The T-0 is accurate to the minute."
     },
-    "window_end": "2026-12-19T11:18:00Z",
-    "window_start": "2026-12-19T08:54:00Z",
+    "window_end": "2026-12-21T01:00:00Z",
+    "window_start": "2026-12-21T00:35:00Z",
     "image": {
-        "id": 1736,
-        "name": "Falcon 9 liftoff from LC-39A",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-        "credit": "SpaceX",
+        "id": 2616,
+        "name": "CZ-8A Launch (SatNet LEO Group 14)",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_20251206093107.jpeg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_thumbnail_20251206093108.jpeg",
+        "credit": "CASC",
         "license": {
-            "id": 5,
-            "name": "CC BY-NC 2.0",
-            "priority": 1,
-            "link": "https://creativecommons.org/licenses/by-nc/2.0/"
+            "id": 1,
+            "name": "Unknown",
+            "priority": 9,
+            "link": null
         },
         "single_use": false,
         "variants": []
