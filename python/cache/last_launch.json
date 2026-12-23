@@ -1,39 +1,39 @@
 {
-    "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
-    "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
+    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
+    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
     "response_mode": "list",
-    "slug": "kuaizhou-1a-centispace-1-group-07-01-02",
-    "launch_designator": null,
+    "slug": "starship-starlink-group-31-3-starship-flight-16",
+    "launch_designator": "2026-291",
     "status": {
         "id": 3,
         "name": "Launch Successful",
         "abbrev": "Success",
         "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
     },
-    "last_updated": "2026-12-21T20:05:30Z",
-    "net": "2026-12-21T18:37:00Z",
+    "last_updated": "2026-12-22T19:51:54Z",
+    "net": "2026-12-21T21:13:57Z",
     "net_precision": {
-        "id": 1,
-        "name": "Minute",
-        "abbrev": "MIN",
-        "description": "The T-0 is accurate to the minute."
+        "id": 0,
+        "name": "Second",
+        "abbrev": "SEC",
+        "description": "The T-0 is accurate to the second."
     },
-    "window_end": "2026-12-21T18:50:00Z",
-    "window_start": "2026-12-21T18:28:00Z",
+    "window_end": "2026-12-21T22:15:00Z",
+    "window_start": "2026-12-21T21:00:00Z",
     "image": {
-        "id": 2600,
-        "name": "Kuaizhou 1A launching VDES A_B",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_1a_lau_image_20251206092920.jpeg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_1a_lau_image_thumbnail_20251206092920.jpeg",
-        "credit": "CASIC",
+        "id": 2849,
+        "name": "Starship 42 during catch attempt",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
+        "credit": "SpaceX",
         "license": {
             "id": 1,
             "name": "Unknown",
             "priority": 9,
             "link": null
         },
-        "single_use": false,
+        "single_use": true,
         "variants": []
     },
     "infographic": null
