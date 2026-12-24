@@ -1,9 +1,9 @@
 {
-    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-    "url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
-    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+    "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
+    "name": "Long March 2C | Yaogan 51-01 to 03",
     "response_mode": "list",
-    "slug": "electron-loxd-loaded-loxsat-1",
+    "slug": "long-march-2c-yaogan-51-01-to-03",
     "launch_designator": null,
     "status": {
         "id": 3,
@@ -11,21 +11,21 @@
         "abbrev": "Success",
         "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s)."
     },
-    "last_updated": "2026-12-23T06:46:06Z",
-    "net": "2026-12-23T05:16:00Z",
+    "last_updated": "2026-12-24T15:15:11Z",
+    "net": "2026-12-24T14:27:00Z",
     "net_precision": {
         "id": 1,
         "name": "Minute",
         "abbrev": "MIN",
         "description": "The T-0 is accurate to the minute."
     },
-    "window_end": "2026-12-23T05:16:00Z",
-    "window_start": "2026-12-23T05:16:00Z",
+    "window_end": "2026-12-24T14:46:00Z",
+    "window_start": "2026-12-24T14:21:00Z",
     "image": {
-        "id": 1727,
-        "name": "[AUTO] Electron - image",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+        "id": 1764,
+        "name": "[AUTO] Long March 2 - image",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg",
+        "thumbnail_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193713.jpeg",
         "credit": null,
         "license": {
             "id": 1,
